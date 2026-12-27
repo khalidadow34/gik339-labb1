@@ -36,14 +36,23 @@ console.log(spela("fotboll"));
 
 
 const add = (num1, num2) => {
+    console.log(num1 == 0);
+console.log(num2 === '0');
+console.log(num2 === 0);
+console.log(num1 == NaN);
+console.log(num1 ? "truthy" : "falsy" )
+
+ if (typeof num1 === "number" && typeof num2 === "number") {
     return num1 + num2;
+} else {
+    console.log("Något av parametrarna är fel");
 }
 
-console.log(add(2, 5));
+    
+}
 
+console.log(add(5,17));
 
-add = 5;
-console.log(add); 
 
 /*
 Reflektion uppgift 3
@@ -60,4 +69,12 @@ Vad return betyder: returnerar ett värde från funktionen, i detta fall returne
 
 
 
+/*
+Reflektion uppgift 4
 
+Vad en ternary operator är och hur den skiljer sig från if: en är en kortare version av if och den kan bara ha sant eller falskt, if kan ha flera.
+
+Skillnaden mellan == och ===: skillnaden är att == kollar bara värdet medans === kollar både värde och även datatyp.
+
+Hur min if-sats stoppar null: min if fasts kollar om num 1 och num 2 är undefined eller null och om dom är det så hamnar dom i else som säger att ett av parametrarna är fel.
+*/
